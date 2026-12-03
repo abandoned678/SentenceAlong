@@ -6,7 +6,7 @@ import Foundation
 let testingIME = ProcessInfo.processInfo.environment["SENTENCEALONG_TEST_BUILD"] == "1"
 
 let package = Package(
-    name: "MacInputMethod",
+    name: "SentenceAlong",
     platforms: [
         .macOS("26.0"),
     ],
